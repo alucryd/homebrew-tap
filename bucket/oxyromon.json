@@ -1,0 +1,21 @@
+{
+    "version": "0.26.0",
+    "description": "Rusty ROM OrgaNizer",
+    "homepage": "https://github.com/alucryd/oxyromon",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/alucryd/oxyromon/releases/download/0.26.0/oxyromon.x86_64-windows-gnullvm.zip",
+            "hash": "f53c915b626147ba4e51ad6d73d32f407abeec1157b3a251f1764493327dc306"
+        }
+    },
+    "bin": "oxyromon.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/alucryd/oxyromon/releases/download/$version/oxyromon.x86_64-windows-gnullvm.zip"
+            }
+        }
+    }
+}
